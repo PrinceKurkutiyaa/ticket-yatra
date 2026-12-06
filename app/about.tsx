@@ -18,7 +18,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 const PROJECT_INFO = {
   appName: "Ticket Yatra",
   version: "v1.0.0",
-  developerName: "Bhavey Dawra",
+  developerName: "Prince Kurkutiya",
   techStack: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
 };
 
